@@ -1,0 +1,112 @@
+﻿{
+  "brand": {
+    "name": "Private Sushi by Chef",
+    "tagline": "Private omakase, crafted in your home"
+  },
+  "nav": {
+    "home": "Home",
+    "experience": "Experience",
+    "menus": "Menus",
+    "gallery": "Gallery",
+    "about": "About Chef",
+    "faq": "FAQ",
+    "booking": "Booking"
+  },
+  "common": {
+    "bookNow": "Request Your Evening",
+    "viewGallery": "View Gallery",
+    "contact": "Contact",
+    "instagram": "Instagram",
+    "serviceArea": "Service Area",
+    "legal": "Legal",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "responsePromise": "Personal reply within 24 hours"
+  },
+  "home": {
+    "heroTitle": "Private Sushi Dining for Life's Most Meaningful Evenings",
+    "heroSubtitle": "I bring the precision of luxury hospitality and the warmth of personal hosting to your table.",
+    "pillarsTitle": "A Personal Signature Experience",
+    "pillars": [
+      "Intimate atmosphere for couples and small gatherings",
+      "Seasonal premium fish, selected market by market",
+      "A calm, tailored flow designed around your occasion"
+    ],
+    "stepsTitle": "How Your Evening Comes Together",
+    "steps": ["Share your request", "Receive a bespoke proposal", "Enjoy your private omakase"],
+    "testimonialsTitle": "What Guests Remember Most",
+    "finalCtaTitle": "Reserve Your Date",
+    "finalCtaText": "Tell me your preferred date, guest count, and occasion. I will prepare a tailored proposal for you."
+  },
+  "experience": {
+    "title": "The Experience",
+    "intro": "From first setup to final tea, each moment is designed with calm precision, elegance, and sincere hospitality.",
+    "flow": ["Arrival and preparation", "Guided omakase service", "Final tea and closing"],
+    "occasionsTitle": "Ideal For",
+    "occasions": ["Anniversaries", "Date nights", "Small private celebrations"],
+    "boundariesTitle": "Service Details",
+    "boundaries": ["2-10 guests", "Approx. 2.5-3 hours", "Travel within selected service area"]
+  },
+  "menus": {
+    "title": "Curated Menus",
+    "intro": "Three refined formats for different moments, always tailored to the rhythm of your evening.",
+    "addonsTitle": "Optional Enhancements",
+    "addons": ["Premium pairing", "Celebration finale", "Extended tasting sequence"],
+    "dietary": "Dietary restrictions and allergies are reviewed carefully before confirmation."
+  },
+  "gallery": {
+    "title": "Gallery",
+    "intro": "A glimpse into the plating, atmosphere, and shared moments at the table.",
+    "filterAll": "All",
+    "filterPlating": "Plating",
+    "filterSetup": "Setup",
+    "filterMoments": "Moments"
+  },
+  "about": {
+    "title": "About the Chef",
+    "intro": "I am currently a sous chef in luxury hospitality, and this private service is the most personal expression of my work.",
+    "philosophyTitle": "My Philosophy",
+    "philosophy": "Balance, seasonality, and understated elegance guide every menu I create.",
+    "storyTitle": "My Story",
+    "story": "Years in hotel kitchens taught me discipline and precision. Private dining lets me bring that same standard into a more intimate setting, where every guest feels seen.",
+    "closing": "Each dinner is prepared with respect for ingredients, attention to detail, and genuine care for the people at the table."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "intro": "Everything you need before requesting your date."
+  },
+  "booking": {
+    "title": "Request Your Private Omakase Evening",
+    "intro": "Share a few details and I will personally prepare a tailored proposal for your dinner.",
+    "fields": {
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone or WhatsApp",
+      "preferredLanguage": "Preferred language",
+      "dateFlexibility": "Preferred date or flexibility",
+      "location": "City / location",
+      "guestCount": "Number of guests",
+      "occasionType": "Occasion",
+      "dietaryNotes": "Dietary notes / allergies",
+      "proposalNotes": "Anything I should know before preparing your proposal"
+    },
+    "sidebarTitle": "Before You Submit",
+    "sidebarPoints": [
+      "Service area: Lisbon and nearby locations",
+      "Designed for 2 to 10 guests",
+      "Each proposal is personally tailored",
+      "WhatsApp follow-up available if preferred"
+    ],
+    "submit": "Send Private Request",
+    "submitting": "Sending...",
+    "validationError": "Please review your details and try again.",
+    "submitError": "Something went wrong. Please try again.",
+    "successTitle": "Request received",
+    "successText": "Thank you for your interest. I will contact you shortly with next steps.",
+    "whatsApp": "Prefer a quick conversation? Message via WhatsApp"
+  },
+  "seo": {
+    "defaultTitle": "Private Sushi Dining | Luxury Omakase at Home",
+    "defaultDescription": "Book a premium private sushi dinner for couples and small groups. Personalized omakase, intimate service, unforgettable evenings."
+  }
+}

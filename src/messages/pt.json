@@ -1,0 +1,112 @@
+﻿{
+  "brand": {
+    "name": "Private Sushi by Chef",
+    "tagline": "Omakase privado, preparado na sua casa"
+  },
+  "nav": {
+    "home": "Inicio",
+    "experience": "Experiencia",
+    "menus": "Menus",
+    "gallery": "Galeria",
+    "about": "Chef",
+    "faq": "FAQ",
+    "booking": "Reservas"
+  },
+  "common": {
+    "bookNow": "Pedir a Sua Noite",
+    "viewGallery": "Ver Galeria",
+    "contact": "Contacto",
+    "instagram": "Instagram",
+    "serviceArea": "Area de Servico",
+    "legal": "Legal",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "responsePromise": "Resposta pessoal em 24 horas"
+  },
+  "home": {
+    "heroTitle": "Sushi Privado para as Noites Mais Especiais",
+    "heroSubtitle": "Levo a precisao da hotelaria de luxo e a hospitalidade proxima para a sua mesa.",
+    "pillarsTitle": "Uma Experiencia Pessoal de Assinatura",
+    "pillars": [
+      "Ambiente intimista para casais e grupos pequenos",
+      "Peixe sazonal premium, escolhido mercado a mercado",
+      "Um ritmo sereno e personalizado para a sua ocasiao"
+    ],
+    "stepsTitle": "Como a Sua Noite Ganha Forma",
+    "steps": ["Partilhe o seu pedido", "Receba uma proposta personalizada", "Desfrute do seu omakase privado"],
+    "testimonialsTitle": "O Que os Clientes Mais Recordam",
+    "finalCtaTitle": "Reserve a Sua Data",
+    "finalCtaText": "Partilhe data, numero de convidados e ocasiao. Vou preparar uma proposta feita para si."
+  },
+  "experience": {
+    "title": "A Experiencia",
+    "intro": "Da preparacao inicial ao cha final, cada momento e desenhado com precisao, elegancia e hospitalidade genuina.",
+    "flow": ["Chegada e preparacao", "Servico omakase guiado", "Cha final e encerramento"],
+    "occasionsTitle": "Ideal Para",
+    "occasions": ["Aniversarios", "Noites especiais", "Celebracoes privadas"],
+    "boundariesTitle": "Detalhes do Servico",
+    "boundaries": ["2-10 convidados", "Aprox. 2.5-3 horas", "Deslocacao dentro da area de servico"]
+  },
+  "menus": {
+    "title": "Menus Curados",
+    "intro": "Tres formatos refinados para momentos diferentes, sempre ajustados ao ritmo da sua noite.",
+    "addonsTitle": "Melhorias Opcionais",
+    "addons": ["Harmonizacao premium", "Final de celebracao", "Sequencia de degustacao estendida"],
+    "dietary": "Alergias e restricoes alimentares sao revistas com cuidado antes da confirmacao."
+  },
+  "gallery": {
+    "title": "Galeria",
+    "intro": "Um olhar sobre empratamento, ambiente e momentos partilhados a mesa.",
+    "filterAll": "Tudo",
+    "filterPlating": "Empratamento",
+    "filterSetup": "Ambiente",
+    "filterMoments": "Momentos"
+  },
+  "about": {
+    "title": "Sobre o Chef",
+    "intro": "Atualmente trabalho como sous chef em hotelaria de luxo, e este servico privado e a expressao mais pessoal da minha cozinha.",
+    "philosophyTitle": "A Minha Filosofia",
+    "philosophy": "Equilibrio, sazonalidade e elegancia discreta orientam cada menu que crio.",
+    "storyTitle": "A Minha Historia",
+    "story": "Anos em cozinhas de hotel ensinaram-me disciplina e precisao. No jantar privado, consigo levar esse mesmo nivel para um ambiente intimista, onde cada cliente se sente verdadeiramente acompanhado.",
+    "closing": "Cada jantar e preparado com respeito pelo produto, atencao ao detalhe e cuidado genuino por quem se senta a mesa."
+  },
+  "faq": {
+    "title": "Perguntas Frequentes",
+    "intro": "Tudo o que precisa antes de pedir a sua data."
+  },
+  "booking": {
+    "title": "Peça a Sua Noite Privada Omakase",
+    "intro": "Partilhe alguns detalhes e vou preparar pessoalmente uma proposta a medida para o seu jantar.",
+    "fields": {
+      "name": "Nome completo",
+      "email": "Email",
+      "phone": "Telefone ou WhatsApp",
+      "preferredLanguage": "Idioma preferido",
+      "dateFlexibility": "Data preferida ou flexibilidade",
+      "location": "Cidade / local",
+      "guestCount": "Numero de convidados",
+      "occasionType": "Ocasiao",
+      "dietaryNotes": "Notas alimentares / alergias",
+      "proposalNotes": "Algo que eu deva saber antes de preparar a sua proposta"
+    },
+    "sidebarTitle": "Antes de Enviar",
+    "sidebarPoints": [
+      "Area de servico: Lisboa e arredores",
+      "Pensado para 2 a 10 convidados",
+      "Cada proposta e criada de forma personalizada",
+      "Seguimento por WhatsApp disponivel"
+    ],
+    "submit": "Enviar Pedido Privado",
+    "submitting": "A enviar...",
+    "validationError": "Reveja os dados e tente novamente.",
+    "submitError": "Ocorreu um erro. Tente novamente.",
+    "successTitle": "Pedido recebido",
+    "successText": "Obrigado pelo seu interesse. Entrarei em contacto em breve com os proximos passos.",
+    "whatsApp": "Prefere uma conversa rapida? Envie mensagem por WhatsApp"
+  },
+  "seo": {
+    "defaultTitle": "Sushi Privado | Omakase de Luxo em Casa",
+    "defaultDescription": "Reserve um jantar privado de sushi premium para casais e grupos pequenos. Omakase personalizado e servico intimista."
+  }
+}

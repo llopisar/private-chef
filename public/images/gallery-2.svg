@@ -1,0 +1,5 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#111111"/>
+  <rect x="120" y="120" width="960" height="660" rx="32" fill="#EDE7DE" fill-opacity="0.16"/>
+  <text x="120" y="760" fill="#F6F1E9" font-family="serif" font-size="92">Private Setup</text>
+</svg>
